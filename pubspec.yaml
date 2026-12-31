@@ -1,0 +1,19 @@
+name: flutter_fintech_app
+description: A Flutter fintech UI prototype with wallet, send-money, cards and analytics screens using clearly labelled demo data.
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
